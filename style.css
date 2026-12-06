@@ -21,6 +21,13 @@ header{height:64px}
 .stat.is-selected .stat-label,.stat.is-selected strong{color:#6751b9}
 .stat:focus-visible{outline:3px solid #b4a2e4;outline-offset:3px}
 .calendar-panel{scroll-margin-top:20px}
+#list .record>div:first-child{min-width:0}
+#list .record strong{font-size:16px}
+#list .record-meta{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:14px;color:#686173;line-height:1.8;margin:8px 0 0}
+#list .record-meta span{display:inline-block}
+#list .record-meta span+span{font-weight:500}
+#list .record>div:last-child{flex-shrink:0}
+@media(max-width:950px){#list .record{flex-wrap:wrap}#list .record>div:last-child{display:flex;flex-wrap:wrap;gap:6px}}
 .focus{margin:16px 0;padding:12px 18px}
 .today-tasks{margin:14px 0 18px}
 .today-tasks .panel-head{padding:14px 20px 8px}
