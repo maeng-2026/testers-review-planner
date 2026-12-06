@@ -21,13 +21,29 @@ header{height:64px}
 .stat.is-selected .stat-label,.stat.is-selected strong{color:#6751b9}
 .stat:focus-visible{outline:3px solid #b4a2e4;outline-offset:3px}
 .calendar-panel{scroll-margin-top:20px}
+.header-actions{display:flex;align-items:center;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+#cloud-status{font-size:11px;color:#7c7390;padding:5px 8px;border-radius:7px;background:#f4f1fa}
+#cloud-status.error{color:#b34d62;background:#fff0f2}
+.modal-head p{margin:0}
+@media(max-width:620px){.header-actions{gap:0}.header-actions .textbtn{font-size:10px;padding:7px 6px}#cloud-status{font-size:9px;padding:4px 5px}}
 #list .record>div:first-child{min-width:0}
 #list .record strong{font-size:16px}
 #list .record-meta{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:14px;color:#686173;line-height:1.8;margin:8px 0 0}
 #list .record-meta span{display:inline-block}
 #list .record-meta span+span{font-weight:500}
 #list .record>div:last-child{flex-shrink:0}
+#sites-view .site-row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 22px;border-top:1px solid var(--border)}
+#sites-view .site-info{display:flex;align-items:center;gap:12px;min-width:0}
+#sites-view .site-info strong{font-size:14px}
+#sites-view .site-address{display:block;max-width:520px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#918a9d;margin-top:5px}
+#sites-view .site-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+#sites-view .site-open{border:1px solid var(--border);border-radius:8px;padding:9px 13px;font-size:12px;color:#7560cf;background:white}
+#sites-view .site-open:hover{background:#f1eefb}
+#sites-view .site-actions button{font-size:12px;color:#c47988}
+#sites-view .site-add{padding:18px 22px;border-top:1px solid var(--border)}
+.side-note p{font-size:13px;line-height:1.9}
 @media(max-width:950px){#list .record{flex-wrap:wrap}#list .record>div:last-child{display:flex;flex-wrap:wrap;gap:6px}}
+@media(max-width:620px){#sites-view .site-row{align-items:flex-start;padding:13px 14px;gap:10px}#sites-view .site-address{max-width:190px}#sites-view .site-actions{gap:4px}#sites-view .site-open,#sites-view .site-actions button{padding:8px 9px;font-size:11px}#sites-view .site-add{padding:14px}}
 .focus{margin:16px 0;padding:12px 18px}
 .today-tasks{margin:14px 0 18px}
 .today-tasks .panel-head{padding:14px 20px 8px}
@@ -52,3 +68,21 @@ header{height:64px}
   .today-tasks .panel-head{padding:12px 14px 8px}
   .today-tasks .record{padding:10px 14px;flex-wrap:wrap}
 }
+
+/* 사이트 이름을 바로 여는 링크로 표시하고, 주소는 화면에서 감춥니다. */
+nav{margin-bottom:44px}
+#sites-view .site-row{display:flex;justify-content:flex-start;align-items:center;gap:14px;padding:16px 22px;border-top:1px solid var(--border)}
+#sites-view .site-name-link{font-size:18px;font-weight:600;color:#373244;flex:1}
+#sites-view .site-name-link:hover{color:var(--purple);text-decoration:underline}
+#sites-view .site-row button{font-size:12px;color:#9995a1;border-color:#eeedf2;background:#fff}
+#sites-view .site-row button:hover{color:#77727f;background:#f7f6f9}
+.side-note p{font-size:13px;line-height:1.9}
+@media(max-width:620px){nav{margin-bottom:0}#sites-view .site-row{padding:13px 14px;gap:10px}#sites-view .site-name-link{font-size:16px}#sites-view .site-row button{padding:8px 9px;font-size:11px}}
+
+/* 왼쪽 메뉴와 작은 목표 사이 간격을 좁힙니다. */
+nav{margin-bottom:0}
+.side-note{margin-top:54px}
+@media(max-width:620px){.side-note{margin-top:0}}
+
+/* 작은 목표를 체험단 사이트 메뉴 가까이 둡니다. */
+.side-note{margin-top:18px}
