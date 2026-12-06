@@ -1,0 +1,25 @@
+# 개인 기록 백업
+체험노트-*.json
+backups/
+
+# 비밀 설정
+.env
+.env.*
+!.env.example
+
+# 개발 및 배포 도구가 생성하는 파일
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+
+# 편집기 및 임시 파일
+.vscode/
+.idea/
+*.log
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
