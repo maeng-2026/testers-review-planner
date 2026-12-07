@@ -86,3 +86,6 @@ nav{margin-bottom:0}
 
 /* 작은 목표를 체험단 사이트 메뉴 가까이 둡니다. */
 .side-note{margin-top:18px}
+
+#list .record-link{font-size:16px;font-weight:600;color:#373244;text-decoration:none}
+#list .record-link:hover{color:var(--purple);text-decoration:underline}
