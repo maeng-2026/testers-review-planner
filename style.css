@@ -26,6 +26,8 @@ header{height:64px}
 #cloud-status.error{color:#b34d62;background:#fff0f2}
 .modal-head p{margin:0}
 @media(max-width:620px){.header-actions{gap:0}.header-actions .textbtn{font-size:10px;padding:7px 6px}#cloud-status{font-size:9px;padding:4px 5px}}
+.record>div:last-child{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}.record button.result-win{color:#a96a17;background:#fff8ec;border-color:#f2dfbf}.record button.result-no{color:#8d8995;background:#faf9fb;border-color:#eeedf1}.record button.result-win,.record button.result-no{font-size:11px;padding:7px 9px;white-space:nowrap}
+@media(max-width:620px){.record{align-items:flex-start}.record>div:last-child{max-width:46%}.record button.result-win,.record button.result-no{font-size:10px;padding:6px}}
 #list .record>div:first-child{min-width:0}
 #list .record strong{font-size:16px}
 #list .record-meta{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:14px;color:#686173;line-height:1.8;margin:8px 0 0}
